@@ -1,5 +1,5 @@
 
-Great\! You have LibreLane v3.0.9, and you also have a source-code checkout at:
+Great\! You have LibreLane v3.0.x, and you also have a source-code checkout at:
 
 bash
 
